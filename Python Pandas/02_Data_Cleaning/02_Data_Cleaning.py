@@ -1,4 +1,4 @@
-# SCRIPT 02: DATA CLEANING
+# 02: DATA CLEANING
 
 # 1: IMPORT LIBRARIES
 import pandas as pd
